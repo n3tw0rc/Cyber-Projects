@@ -1,7 +1,9 @@
 # Network Administration: Scanning and Segmenting a Virtual Network
 
 **Type:** Lab project (Lighthouse Labs Cybersecurity Program, Project 1)
+
 **Date:** August 2024
+
 **Tools:** Nmap, Zenmap, Wireshark, Cisco Packet Tracer, VirtualBox
 
 ## Problem
