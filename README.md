@@ -1,8 +1,6 @@
 # Cybersecurity Projects
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-n3tw0rc.github.io-1570c9)](https://n3tw0rc.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ykokila-0A66C2?logo=linkedin)](https://www.linkedin.com/in/ykokila)
-[![Email](https://img.shields.io/badge/Email-kokila.cyber%40gmail.com-555555?logo=gmail)](mailto:kokila.cyber@gmail.com)
+**[Portfolio](https://n3tw0rc.github.io)** · **[LinkedIn](https://www.linkedin.com/in/ykokila)** · **[Email](mailto:kokila.cyber@gmail.com)**
 
 A collection of hands-on cybersecurity projects covering incident response, digital forensics, vulnerability assessment, risk management and security architecture.
 
